@@ -6,7 +6,7 @@ You get nothing? ok. try typing py. (if this works jump to fixing.)
 Still nothing? try python3. (if this works jump to fixing.)
 Still nothing? Please check if python is installed.
 
-# Fxixing
+# Fixing
 You now know, that it isnt python. It is py or python3.
 Open the msfamdisable folder. in there open the files folder.
 In this folder edit the start.bat and replace in line 4 the "python" with what ever worked for you.
