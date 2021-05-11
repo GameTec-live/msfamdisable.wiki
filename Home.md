@@ -1,2 +1,2 @@
 # **Welcome to ms-famdisable.** 
-This wiki is supposed to guide you through [installing](https://github.com/GameTec-live/msfamdisable/wiki/Installing), using and troubleshooting ms-famdisable.
+This wiki is supposed to guide you through [installing](https://github.com/GameTec-live/msfamdisable/wiki/Installing), [using](https://github.com/GameTec-live/msfamdisable/wiki/Using) and troubleshooting ms-famdisable.
