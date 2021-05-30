@@ -1,3 +1,8 @@
+Bevore you contineue reading: Please open the Settings Page and press the fix button and see, if this fixed the issue! :)
+
+
+
+
 If it is an error like: An errror occoured, please copy the console/log and create a new issue.
 If the erroer is: cant find commans python
 then please follow along!
