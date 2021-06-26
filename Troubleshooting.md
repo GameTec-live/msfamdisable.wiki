@@ -4,7 +4,7 @@ Bevore you contineue reading: Please open the Settings Page and press the fix bu
 
 
 If it is an error like: An errror occoured, please copy the console/log and create a new issue.
-If the erroer is: cant find commans python
+If the erroer is: cant find command python
 then please follow along!
 open a cmd and type python. if you get greeted by python. please open an issue.
 You get nothing? ok. try typing py. (if this works jump to fixing.)
